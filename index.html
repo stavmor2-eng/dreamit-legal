@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DreamIt Legal & Support</title>
+    <style>
+      :root {
+        --bg: #f3edff;
+        --panel: rgba(255, 255, 255, 0.86);
+        --text: #1f1a26;
+        --muted: #665e71;
+        --primary: #7b61ff;
+        --line: #e2d8f5;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(175, 143, 255, 0.24), transparent 28%),
+          radial-gradient(circle at bottom right, rgba(115, 184, 255, 0.22), transparent 24%),
+          linear-gradient(180deg, #faf8ff 0%, var(--bg) 100%);
+      }
+
+      .shell {
+        width: min(920px, calc(100vw - 32px));
+        margin: 0 auto;
+        padding: 56px 0 64px;
+      }
+
+      .hero {
+        background: linear-gradient(160deg, #1b1450 0%, #2a2082 55%, #2745b2 100%);
+        color: #fff;
+        border-radius: 32px;
+        padding: 36px;
+        box-shadow: 0 30px 60px rgba(43, 30, 92, 0.18);
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        font-size: 12px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        opacity: 0.82;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(34px, 5vw, 54px);
+        line-height: 1.02;
+      }
+
+      .hero p {
+        margin: 16px 0 0;
+        max-width: 640px;
+        color: rgba(255, 255, 255, 0.84);
+        font-size: 17px;
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 16px;
+        margin-top: 24px;
+      }
+
+      .card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 22px;
+        box-shadow: 0 16px 36px rgba(95, 76, 154, 0.08);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 20px 40px rgba(95, 76, 154, 0.12);
+      }
+
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 24px;
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .footer {
+        margin-top: 26px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      code {
+        background: rgba(123, 97, 255, 0.08);
+        padding: 2px 6px;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">DreamIt</p>
+        <h1>Legal, Privacy, and Account Support</h1>
+        <p>
+          This public page exists so DreamIt users and Google Play reviewers can access our
+          privacy information, terms, and account deletion instructions in one place.
+        </p>
+      </section>
+
+      <section class="grid">
+        <a class="card" href="./privacy-policy.html">
+          <h2>Privacy Policy</h2>
+          <p>How DreamIt uses dream text, voice-based features, cloud sync, and AI analysis.</p>
+        </a>
+
+        <a class="card" href="./terms-of-service.html">
+          <h2>Terms of Service</h2>
+          <p>What DreamIt provides, how it should be used, and the current service boundaries.</p>
+        </a>
+
+        <a class="card" href="./account-deletion.html">
+          <h2>Account Deletion</h2>
+          <p>How to request deletion of a DreamIt account and the data associated with it.</p>
+        </a>
+      </section>
+
+      <p class="footer">
+        Contact email for support and deletion requests:
+        <code>dreamit.app.contact@gmail.com</code>
+      </p>
+    </main>
+  </body>
+</html>

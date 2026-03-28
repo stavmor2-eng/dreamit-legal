@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DreamIt Account Deletion</title>
+    <style>
+      :root {
+        --bg: #f6f1ff;
+        --panel: rgba(255, 255, 255, 0.9);
+        --text: #1f1a26;
+        --muted: #645b70;
+        --line: #e4daf5;
+        --primary: #7b61ff;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(171, 143, 255, 0.22), transparent 24%),
+          linear-gradient(180deg, #fdfcff 0%, var(--bg) 100%);
+      }
+      .shell {
+        width: min(860px, calc(100vw - 32px));
+        margin: 0 auto;
+        padding: 42px 0 60px;
+      }
+      a { color: var(--primary); text-decoration: none; }
+      .back { font-size: 14px; color: var(--muted); }
+      .hero, .section {
+        margin-top: 18px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 24px;
+        box-shadow: 0 18px 40px rgba(89, 71, 145, 0.08);
+      }
+      h1 { margin: 0; font-size: clamp(32px, 4vw, 44px); }
+      h2 { margin: 0 0 10px; font-size: 22px; }
+      p, li {
+        line-height: 1.75;
+        color: var(--muted);
+      }
+      ul { margin: 8px 0 0 20px; }
+      code {
+        background: rgba(123, 97, 255, 0.08);
+        padding: 2px 6px;
+        border-radius: 8px;
+      }
+      .email {
+        font-size: 18px;
+        color: var(--text);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <a class="back" href="./index.html">Back to DreamIt legal hub</a>
+
+      <section class="hero">
+        <h1>DreamIt Account Deletion</h1>
+        <p>
+          DreamIt users can request deletion of their DreamIt account and associated synced cloud
+          data by contacting support.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>How to request deletion</h2>
+        <ol>
+          <li>Send an email to <span class="email">dreamit.app.contact@gmail.com</span>.</li>
+          <li>Use the subject line <code>DreamIt Account Deletion Request</code>.</li>
+          <li>Include the Google account email used with DreamIt.</li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <h2>What will be deleted</h2>
+        <ul>
+          <li>DreamIt account-linked profile data stored for app authentication and sync</li>
+          <li>Synced dream entries</li>
+          <li>Saved analyses and related cloud-synced metadata</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>What may be retained temporarily</h2>
+        <ul>
+          <li>Operational logs or minimal records that may be retained briefly for security, fraud prevention, or legal compliance</li>
+          <li>Information that must be retained to complete the deletion workflow safely</li>
+        </ul>
+        <p>
+          DreamIt aims to process deletion requests as quickly as possible after verification of the
+          account owner.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
